@@ -1,0 +1,16 @@
+# Secret keys
+backend/.env
+
+# Python cache
+__pycache__/
+*.pyc
+venv/
+
+# Database
+*.db
+
+# Node modules
+node_modules/
+
+# React build
+frontend/build/
